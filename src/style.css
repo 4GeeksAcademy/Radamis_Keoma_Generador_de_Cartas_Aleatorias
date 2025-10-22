@@ -1,5 +1,45 @@
 @import "bootstrap/dist/css/bootstrap.min.css";
 
 body{
-    background: white;
+    display: flex;
+    background: rgb(1, 154, 42);
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 100px;
+    
+}
+.card{ 
+    width: 300px;
+    height: 400px;
+    background: whitesmoke;
+    border-color: black;
+    border-radius: 6px;       
+}
+#ElUp{
+    font-size: 30px;
+    padding-left: 15px;
+    margin-top: none;
+
+}
+#ElDown{
+    font-size: 30px;
+    text-align: end;
+    padding-right: 15px;
+    transform: rotateX(3.142rad)
+
+}
+#ElCentre{
+    font-size: 100px;
+    line-height: 300px;
+    text-align: center;
+
+}
+.mensaje{
+    color: rgb(184, 14, 231);
+    position: fixed;
+    top: 40px;
+    left: 370px;
+    width:auto;
+    background-color: aqua;
 }
